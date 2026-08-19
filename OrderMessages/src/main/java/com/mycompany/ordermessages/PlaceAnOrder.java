@@ -52,6 +52,26 @@ public class PlaceAnOrder {
                     default -> throw new OrderException(OrderMessages.MESSAGES[6]);
                 }
                 
+                System.out.print("Enter quantity: ");
+                String quantityInput = input.nextLine();
+                
+                int quantity;
+                
+                try {
+                    quantity = Integer.parseInt(quantityInput);
+                } catch (NumberFormatException e) {
+                    throw new OrderException(OrderMessages.MESSAGES[3]);
+                }
+                
+                if (quantity < 1) {
+                    throw new OrderException(OrderMessages.MESSAGES[4]);
+                }
+                
+                if (quantity > 12) {
+                    throw new OrderException(OrderMessages.MESSAGES[5]);
+                }
+                
+ 
             }
 
             }
