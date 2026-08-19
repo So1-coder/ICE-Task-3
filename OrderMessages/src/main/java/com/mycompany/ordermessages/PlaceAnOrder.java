@@ -71,8 +71,21 @@ public class PlaceAnOrder {
                     throw new OrderException(OrderMessages.MESSAGES[5]);
                 }
                 
- 
+                double total = quantity * price;
+                
+                System.out.println();
+                System.out.println("Order successful!");
+                System.out.println("Item number: " + itemNumber);
+                System.out.println("Quantity: " + quantity);
+                System.out.printf("Price per item: $%.2f%n", price);
+                System.out.printf("Total amount due: $%.2f%n", total);
+                
+            } catch (OrderException e) {
+                
+                System.out.println();
+                System.out.println("ERROR: " + e.getMessage());
             }
 
             }
+}
 }
