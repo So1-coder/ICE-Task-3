@@ -37,7 +37,21 @@ public class PlaceAnOrder {
                     throw new OrderException(OrderMessages.MESSAGES[2]);
                 }
                 
-               
+                double price;
+                
+                switch (itemNumber) {
+                    
+                    case 111 -> price = 0.89;
+                    
+                    case 222 -> price = 1.47;
+                    
+                    case 333 -> price = 2.43;
+                    
+                    case 444 -> price = 5.99;
+                    
+                    default -> throw new OrderException(OrderMessages.MESSAGES[6]);
+                }
+                
             }
 
             }
